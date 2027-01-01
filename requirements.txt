@@ -1,6 +1,8 @@
 gradio
 langchain
 langchain-google-genai
+langchain-redis
 langfuse
 python-dotenv
 pydantic
+redis
